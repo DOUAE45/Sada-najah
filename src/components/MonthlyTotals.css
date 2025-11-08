@@ -1,0 +1,116 @@
+.monthly-totals-section {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 2px solid #dee2e6;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.section-header h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.months-totals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.month-total-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.month-total-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #667eea;
+}
+
+.month-total-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.month-total-name {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.dollar-icon {
+  color: #10b981;
+  opacity: 0.7;
+}
+
+.month-total-amount {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #10b981;
+  text-align: center;
+}
+
+.grand-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 18px 25px;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.grand-total-label {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.grand-total-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .months-totals-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+  }
+
+  .month-total-card {
+    padding: 12px;
+  }
+
+  .month-total-amount {
+    font-size: 1.1rem;
+  }
+
+  .grand-total {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+
+  .grand-total-value {
+    font-size: 1.5rem;
+  }
+}
+
